@@ -1,0 +1,19 @@
+# Test images
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.tif
+*.bmp
+*.webp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Claude
+.claude/
